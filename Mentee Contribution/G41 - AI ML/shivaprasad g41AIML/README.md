@@ -1,7 +1,7 @@
 
 # Resilient Multi-Agent Tax Rule Engine & Data Reconciler
 
-**Student:** CHAKALI SHIVA PRASAD  |  **Batch:** G41 AI/ML  |  **Task:** Task X *(update)*
+**Student:** CHAKALI SHIVA PRASAD  |  **Batch:** G41 AI/ML  |  **Task:** Task 1 : RESILIENT MULTIAGENT TAX RULE ENGINE AND DATA RECONCILER*
 
 ---
 
